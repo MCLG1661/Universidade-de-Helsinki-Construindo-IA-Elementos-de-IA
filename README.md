@@ -2,12 +2,12 @@
 
 > Laboratório educacional de IA aplicada à saúde, com **Natural Language Processing (NLP)**, classificação lexical e identificação experimental de evidências textuais. Interface PT/EN; motor linguístico em português. Não destinado ao uso clínico.
 
-![Status](https://img.shields.io/badge/status-MVP-success)
-[![Version](https://img.shields.io/badge/version-1.1.1-blue)](https://github.com/MCLG1661/Universidade-de-Helsinki-Construindo-IA-Elementos-de-IA/tree/v1.1.1)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)
-![NLP](https://img.shields.io/badge/NLP-Lexical%20Classification-6d7cff)
-![Responsible AI](https://img.shields.io/badge/Responsible%20AI-Educational-b9f227)
-![Deploy](https://img.shields.io/badge/deploy-Vercel-black)
+![Status](docs/badges/badge-d49af2cf2b9e51eb83e2.svg)
+[![Version](docs/badges/badge-5f5d2e53481704308ce9.svg)](https://github.com/MCLG1661/Universidade-de-Helsinki-Construindo-IA-Elementos-de-IA/tree/v1.1.1)
+![JavaScript](docs/badges/badge-3dacdf7241493598f7b0.svg)
+![NLP](docs/badges/badge-8ad692920fb0afdd09c8.svg)
+![Responsible AI](docs/badges/badge-138d5b7985ed90063c4a.svg)
+![Deploy](docs/badges/badge-352a1f25257d7788ee41.svg)
 
 ## English Overview
 
