@@ -2,12 +2,12 @@
 
 > Laboratório educacional de IA aplicada à saúde, com **Natural Language Processing (NLP)**, classificação lexical e identificação experimental de evidências textuais. Interface PT/EN; motor linguístico em português. Não destinado ao uso clínico.
 
-[![Status](https://img.shields.io/badge/status-MVP-success)]()
+![Status](https://img.shields.io/badge/status-MVP-success)
 [![Version](https://img.shields.io/badge/version-1.1.1-blue)](https://github.com/MCLG1661/Universidade-de-Helsinki-Construindo-IA-Elementos-de-IA/tree/v1.1.1)
-[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)]()
-[![NLP](https://img.shields.io/badge/NLP-Lexical%20Classification-6d7cff)]()
-[![Responsible AI](https://img.shields.io/badge/Responsible%20AI-Educational-b9f227)]()
-[![Deploy](https://img.shields.io/badge/deploy-Vercel-black)]()
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)
+![NLP](https://img.shields.io/badge/NLP-Lexical%20Classification-6d7cff)
+![Responsible AI](https://img.shields.io/badge/Responsible%20AI-Educational-b9f227)
+![Deploy](https://img.shields.io/badge/deploy-Vercel-black)
 
 ## English Overview
 
